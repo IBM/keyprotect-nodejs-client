@@ -10,17 +10,17 @@
     [
       "@semantic-release/npm",
       {
-        "pkgRoot": "dist",
         "npmPublish": false
       }
     ],
-    "@semantic-release/git",
     [
       "@semantic-release/exec",
       {
+        "prepareCmd": "cp package.json dist/package.json",
         "publishCmd": "npm stage publish dist"
       }
     ],
+    "@semantic-release/git",
     "@semantic-release/github"
   ]
 }
