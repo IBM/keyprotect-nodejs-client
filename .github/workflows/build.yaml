@@ -79,6 +79,45 @@ jobs:
           fi
 
 
+  # Dry run of semantic-release on non-release branches (and manual runs) so the
+  # release config can be checked without merging to master. Nothing is
+  # published, tagged, committed or pushed.
+  release-dry-run:
+    if: "github.ref_name != 'master' && github.event_name != 'pull_request'"
+    name: semantic-release (dry run)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write # Needed so the git plugin's push check passes
+      id-token: write # Lets the npm plugin verify the OIDC (trusted publishing) exchange
+      issues: write
+      pull-requests: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: "lts/*"
+
+      - name: Show npm version
+        run: |
+          npm --version
+          npm stage --help || true
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run semantic-release (dry run)
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          NPM_CONFIG_PROVENANCE: true
+        run: npx semantic-release --dry-run --branches "${{ github.ref_name }}"
+
   publish-release:
     if: "github.ref_name == 'master' && github.event_name != 'pull_request'"
     name: semantic-release
