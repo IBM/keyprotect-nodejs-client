@@ -1,3 +1,10 @@
+## [0.4.10](https://github.com/IBM/keyprotect-nodejs-client/compare/v0.4.9...v0.4.10) (2026-12-17)
+
+### Bug Fixes
+
+* **build:** OIDC comma ([#85](https://github.com/IBM/keyprotect-nodejs-client/issues/85)) ([7a49d5f](https://github.com/IBM/keyprotect-nodejs-client/commit/7a49d5f9cb5ba72b2c8647c5ee96d09cbf5332ae))
+* **build:** use stage publish ([#84](https://github.com/IBM/keyprotect-nodejs-client/issues/84)) ([5ced849](https://github.com/IBM/keyprotect-nodejs-client/commit/5ced849cb461a2d771812570aa67272facf5cec6))
+
 ## [0.4.9](https://github.com/IBM/keyprotect-nodejs-client/compare/v0.4.8...v0.4.9) (2026-12-17)
 
 ### Bug Fixes
