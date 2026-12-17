@@ -3,45 +3,24 @@
   "branches": [
     "master"
   ],
-  "verifyConditions": [
-    "@semantic-release/changelog",
-    "@semantic-release/npm",
-    "@semantic-release/git"
-  ],
   "plugins": [
     "@semantic-release/commit-analyzer",
     "@semantic-release/release-notes-generator",
-    [
-      "@semantic-release/npm",
-      {
-        "npmPublish": false
-      }
-    ],
-    [
-      "@semantic-release/exec",
-      {
-        "publishCmd": "npm stage publish"
-      }
-    ],
-    "@semantic-release/github"
-  ],
-  "prepare": [
     "@semantic-release/changelog",
-    "@semantic-release/npm",
-    "@semantic-release/git"
-  ],
-  "publish": [
     [
       "@semantic-release/npm",
       {
         "pkgRoot": "dist",
-        "npmPublish": true,
-        "provenance": true
+        "npmPublish": false
       }
     ],
-    {
-      "path": "@semantic-release/github"
-    }
+    "@semantic-release/git",
+    [
+      "@semantic-release/exec",
+      {
+        "publishCmd": "npm stage publish dist"
+      }
+    ],
+    "@semantic-release/github"
   ]
-
 }
