@@ -1,3 +1,10 @@
+## [0.4.11](https://github.com/IBM/keyprotect-nodejs-client/compare/v0.4.10...v0.4.11) (2026-12-17)
+
+### Bug Fixes
+
+* **build:** remove tsc-publish from the workflow. ([#87](https://github.com/IBM/keyprotect-nodejs-client/issues/87)) ([865f784](https://github.com/IBM/keyprotect-nodejs-client/commit/865f784a3175eeec47f8222386963c4212909d38))
+* **build:** update releaserc fully ([#86](https://github.com/IBM/keyprotect-nodejs-client/issues/86)) ([cd91fa3](https://github.com/IBM/keyprotect-nodejs-client/commit/cd91fa3b75f03038ab56266a7748348f60df324e))
+
 ## [0.4.10](https://github.com/IBM/keyprotect-nodejs-client/compare/v0.4.9...v0.4.10) (2026-12-17)
 
 ### Bug Fixes
