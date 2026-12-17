@@ -1,3 +1,9 @@
+## [0.4.8](https://github.com/IBM/keyprotect-nodejs-client/compare/v0.4.7...v0.4.8) (2026-12-17)
+
+### Bug Fixes
+
+* **deps:** update dependencies where possible ([#80](https://github.com/IBM/keyprotect-nodejs-client/issues/80)) ([1e90efb](https://github.com/IBM/keyprotect-nodejs-client/commit/1e90efb88942f9a126b77d25c68aaba671130b3e))
+
 ## [0.4.7](https://github.com/IBM/keyprotect-nodejs-client/compare/v0.4.6...v0.4.7) (2026-09-30)
 
 

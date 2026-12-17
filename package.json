@@ -1,6 +1,6 @@
 {
   "name": "@ibm-cloud/ibm-key-protect",
-  "version": "0.4.7",
+  "version": "0.4.8",
   "description": "IBM Cloud Key Protect Node SDK",
   "repository": {
     "type": "git",
