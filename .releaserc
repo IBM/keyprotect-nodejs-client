@@ -8,6 +8,23 @@
     "@semantic-release/npm",
     "@semantic-release/git"
   ],
+  "plugins": [
+    "@semantic-release/commit-analyzer",
+    "@semantic-release/release-notes-generator",
+    [
+      "@semantic-release/npm",
+      {
+        "npmPublish": false
+      }
+    ],
+    [
+      "@semantic-release/exec",
+      {
+        "publishCmd": "npm stage publish"
+      }
+    ],
+    "@semantic-release/github"
+  ]
   "prepare": [
     "@semantic-release/changelog",
     "@semantic-release/npm",
@@ -26,4 +43,5 @@
       "path": "@semantic-release/github"
     }
   ]
+
 }
