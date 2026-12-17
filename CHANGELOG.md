@@ -1,3 +1,10 @@
+## [0.4.9](https://github.com/IBM/keyprotect-nodejs-client/compare/v0.4.8...v0.4.9) (2026-12-17)
+
+### Bug Fixes
+
+* **build:** Removing the .npmrc should make OIDC work. ([#83](https://github.com/IBM/keyprotect-nodejs-client/issues/83)) ([67aadb1](https://github.com/IBM/keyprotect-nodejs-client/commit/67aadb165b7b818a7d39c134097b8f44334f4166))
+* **build:** update workflow to use OIDC ([#81](https://github.com/IBM/keyprotect-nodejs-client/issues/81)) ([812ae2e](https://github.com/IBM/keyprotect-nodejs-client/commit/812ae2e7998a15e617a05c6dd37fab991035aec2))
+
 ## [0.4.8](https://github.com/IBM/keyprotect-nodejs-client/compare/v0.4.7...v0.4.8) (2026-12-17)
 
 ### Bug Fixes
