@@ -1,3 +1,9 @@
+## [0.4.12](https://github.com/IBM/keyprotect-nodejs-client/compare/v0.4.11...v0.4.12) (2026-12-18)
+
+### Bug Fixes
+
+* **build:** add a dry-run to semantic-release to help debug ([#88](https://github.com/IBM/keyprotect-nodejs-client/issues/88)) ([c221c1e](https://github.com/IBM/keyprotect-nodejs-client/commit/c221c1ef00827c78a199cf4e5ae07356d48abac8))
+
 ## [0.4.11](https://github.com/IBM/keyprotect-nodejs-client/compare/v0.4.10...v0.4.11) (2026-12-17)
 
 ### Bug Fixes
