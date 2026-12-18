@@ -17,6 +17,7 @@
       "@semantic-release/exec",
       {
         "execCwd": "dist",
+        "prepareCmd": "cp ../package.json package.json",
         "publishCmd": "env -u NPM_CONFIG_USERCONFIG npm stage publish"
       }
     ],
