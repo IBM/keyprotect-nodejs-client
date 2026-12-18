@@ -1,3 +1,9 @@
+## [0.4.13](https://github.com/IBM/keyprotect-nodejs-client/compare/v0.4.12...v0.4.13) (2026-12-18)
+
+### Bug Fixes
+
+* **build:** clean up more vestigial stuff ([#90](https://github.com/IBM/keyprotect-nodejs-client/issues/90)) ([ae018c4](https://github.com/IBM/keyprotect-nodejs-client/commit/ae018c4bb9ebb9b9bb7f33753e39c7cd650c6196))
+
 ## [0.4.12](https://github.com/IBM/keyprotect-nodejs-client/compare/v0.4.11...v0.4.12) (2026-12-18)
 
 ### Bug Fixes
